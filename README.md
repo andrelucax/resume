@@ -1,9 +1,19 @@
-# Resume
+﻿# Resume
 
 ## Compiling
+
+English (default):
+
 ```sh
-pdflatex -job-name=latest main.tex
+pdflatex -job-name=resume-en main.tex
+```
+
+Portuguese:
+
+```sh
+pdflatex -job-name=resume-pt "\def\lang{pt}\input{main.tex}"
 ```
 
 ## Development environment
-MikTex: 5.5.0
+
+MikTeX: 5.5.0

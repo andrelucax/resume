@@ -1,4 +1,4 @@
-\documentclass[letterpaper,11pt]{article}
+﻿\documentclass[letterpaper,11pt]{article}
 
 \usepackage[empty]{fullpage}
 \usepackage{xltabular}
@@ -9,6 +9,10 @@
 \usepackage{hyperref}
 \usepackage[export]{adjustbox}
 \usepackage{titlesec}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\providecommand{\lang}{en}
+\newcommand{\textbylang}[2]{\def\portugues{pt}\ifx\lang\portugues #1\else #2\fi}
 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.3em}
@@ -29,13 +33,13 @@
 \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X m{3cm}}
     {
         {\huge {\color{airforceblue}André Lucas de Sousa Pinto}} \par
-        {\large {\color{airforceblue}Tech Lead $\vert$ Software Engineer}} \par
+        {\large {\color{airforceblue}\textbylang{Líder Técnico}{Tech Lead} $\vert$ \textbylang{Engenheiro de Software}{Software Engineer}}} \par
         \centering
         \href{https://portfolio.andrelucax.com}{\color{blue}{portfolio.andrelucax.com}} ~ \textbf{·} ~
         \href{https://www.linkedin.com/in/andrelucax}{\color{blue}{linkedin.com/in/andrelucax}} ~ \textbf{·} ~
         \href{https://github.com/andrelucax}{\color{blue}{github.com/andrelucax}} ~
         \href{mailto:andrelucax@gmail.com}{\color{blue}{andrelucax@gmail.com}} ~ \textbf{·} ~
-        Brazil \par
+        \textbylang{Brasil}{Brazil} \par
     }
     &
     {
@@ -48,56 +52,56 @@
     }
 \end{tabularx}
 
-Software Engineer and Tech Lead with experience designing, building, and evolving secure, scalable software systems. Skilled in .NET, C\#, Angular, and full-stack development, with a background in biometric authentication, digital certificates, software quality, and technical leadership. Experienced in making technical decisions, guiding developers, collaborating with clients, and supporting systems through ongoing development and issue resolution.
+\textbylang{Engenheiro de Software e Tech Lead com experi\^encia em projetar, desenvolver e evoluir sistemas seguros e escal\'aveis. Conhecimento em .NET, C\#, Angular e desenvolvimento full stack, com atua\c{c}\~ao em autentica\c{c}\~ao biom\'etrica, certificados digitais, qualidade de software e lideran\c{c}a t\'ecnica. Experi\^encia em decis\~oes t\'ecnicas, orienta\c{c}\~ao de desenvolvedores, colabora\c{c}\~ao com clientes e suporte cont\'inuo a sistemas, incluindo investiga\c{c}\~ao e corre\c{c}\~ao de problemas.}{Software Engineer and Tech Lead with experience designing, building, and evolving secure, scalable software systems. Skilled in .NET, C\#, Angular, and full-stack development, with a background in biometric authentication, digital certificates, software quality, and technical leadership. Experienced in making technical decisions, guiding developers, collaborating with clients, and supporting systems through ongoing development and issue resolution.}
 
-\section{EDUCATION}
+\section{\textbylang{FORMA\c{C}\~AO}{EDUCATION}}
 {
     \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X >{\raggedleft\arraybackslash}X@{}}
-        \textbf{Universidade de Brasília} & \textbf{Brasília, DF, Brazil} \\
-        B.Sc. in Software Engineering & 2017 - 2022 \\
+        \textbf{Universidade de Brasília} & \textbf{Brasília, DF, \textbylang{Brasil}{Brazil}} \\
+        \textbylang{Bacharelado em Engenharia de Software}{B.Sc. in Software Engineering} & 2017 - 2022 \\
     \end{tabularx}
 }
 
-\section{PROFESSIONAL EXPERIENCE}
+\section{\textbylang{EXPERI\^ENCIA PROFISSIONAL}{PROFESSIONAL EXPERIENCE}}
 {
     \begin{tabularx}{\textwidth}{@{}X@{}}
         {
-            \textbf{11/2025 -- 12/2026} $\vert$ \textbf{Tech Lead $\vert$ \href{https://www.lacunasoftware.com/}{\color{blue}{Lacuna Software}} $\vert$ Remote} \newline
-            Led the continued development of the registration authority platform and made the technical decisions that guided its implementation. Analyzed new regulations issued by Brazil's National Institute of Information Technology (ITI) and implemented the resulting changes. Provided day-to-day technical guidance to team members, helped them resolve implementation questions, and reviewed and approved their pull requests. Met with clients and maintained regular communication to gather feedback, and supported the project by investigating reported issues and implementing fixes.
+            \textbf{11/2025 -- 12/2026} $\vert$ \textbf{Tech Lead $\vert$ \href{https://www.lacunasoftware.com/}{\color{blue}{Lacuna Software}} $\vert$ \textbylang{Remoto}{Remote}} \newline
+            \textbylang{Liderei a continuidade do desenvolvimento da plataforma de autoridade de registro e tomei as decisões técnicas que orientaram sua implementação. Analisei novas normativas do Instituto Nacional de Tecnologia da Informação (ITI) e implementei as mudanças necessárias. Orientei tecnicamente os membros da equipe, ajudei a resolver dúvidas de implementação e revisei e aprovei pull requests. Realizei reuniões com clientes, coletei feedback e mantive comunicação regular. Também cuidei da sustentação do projeto, investigando problemas reportados e implementando correções.}{Led the continued development of the registration authority platform and made the technical decisions that guided its implementation. Analyzed new regulations issued by Brazil's National Institute of Information Technology (ITI) and implemented the resulting changes. Provided day-to-day technical guidance to team members, helped them resolve implementation questions, and reviewed and approved their pull requests. Met with clients and maintained regular communication to gather feedback, and supported the project by investigating reported issues and implementing fixes.}
         } \\
         {
-            \textbf{09/2021 -- 11/2025} $\vert$ \textbf{Full Stack Developer $\vert$ \href{https://www.lacunasoftware.com/}{\color{blue}{Lacuna Software}} $\vert$ Remote} \newline
-            Built a registration authority platform from the ground up for use in Brazil, Cape Verde, and Paraguay, implementing features for video conferencing, biometric data collection, digital certificate issuance, digital signatures, and automated email notifications. Contributed to the company's core projects, which underpin its other products, and helped establish shared standards for unit, integration, and end-to-end testing. Developed a multi-tenant application and upgraded legacy systems to newer versions of .NET and Angular. Also contributed to biometric authentication projects involving liveness detection.
+            \textbf{09/2021 -- 11/2025} $\vert$ \textbf{\textbylang{Desenvolvedor Full Stack}{Full Stack Developer} $\vert$ \href{https://www.lacunasoftware.com/}{\color{blue}{Lacuna Software}} $\vert$ \textbylang{Remoto}{Remote}} \newline
+            \textbylang{Desenvolvi do zero uma plataforma de autoridade de registro para uso no Brasil, em Cabo Verde e no Paraguai, com funcionalidades de videoconferência, coleta de dados biométricos, emissão de certificados digitais, assinaturas digitais e notificações automáticas por e-mail. Contribuí para projetos-base da empresa, que servem de fundamento para outros produtos, e ajudei a estabelecer padrões compartilhados de testes unitários, de integração e de ponta a ponta. Desenvolvi uma aplicação multi-tenant e atualizei sistemas legados para versões mais recentes do .NET e Angular. Também contribuí para projetos de autenticação biométrica com detecção de vivacidade.}{Built a registration authority platform from the ground up for use in Brazil, Cape Verde, and Paraguay, implementing features for video conferencing, biometric data collection, digital certificate issuance, digital signatures, and automated email notifications. Contributed to the company's core projects, which underpin its other products, and helped establish shared standards for unit, integration, and end-to-end testing. Developed a multi-tenant application and upgraded legacy systems to newer versions of .NET and Angular. Also contributed to biometric authentication projects involving liveness detection.}
         } \\
         {
-            \textbf{03/2021 -- 08/2021} $\vert$ \textbf{Intern $\vert$ \href{https://portal.tcu.gov.br/inicio/}{\color{blue}{Federal Court of Accounts (TCU)}} $\vert$ Brazil} \newline
-            Developed new applications and maintained existing ones, helping improve team productivity and transparency.
+            \textbf{03/2021 -- 08/2021} $\vert$ \textbf{\textbylang{Estagiário}{Intern} $\vert$ \href{https://portal.tcu.gov.br/inicio/}{\color{blue}{Tribunal de Contas da União (TCU)}} $\vert$ \textbylang{Brasil}{Brazil}} \newline
+            \textbylang{Desenvolvi novas aplicações e mantive as existentes, contribuindo para melhorar a produtividade e a transparência da equipe.}{Developed new applications and maintained existing ones, helping improve team productivity and transparency.}
         } \\
         {
-            \textbf{09/2020 -- 02/2021} $\vert$ \textbf{Intern $\vert$ \href{https://www.companhiadaterra.com/}{\color{blue}{Companhia da Terra}} $\vert$ Brazil} \newline
-            Developed a companion app for a pet shop that reminded customers when their pets were due for medication or vaccinations, helping increase store sales and improve pet care.
+            \textbf{09/2020 -- 02/2021} $\vert$ \textbf{\textbylang{Estagiário}{Intern} $\vert$ \href{https://www.companhiadaterra.com/}{\color{blue}{Companhia da Terra}} $\vert$ \textbylang{Brasil}{Brazil}} \newline
+            \textbylang{Desenvolvi um aplicativo para um pet shop que lembrava os clientes quando seus animais precisavam de medicamentos ou vacinas, contribuindo para aumentar as vendas da loja e melhorar o cuidado com os pets.}{Developed a companion app for a pet shop that reminded customers when their pets were due for medication or vaccinations, helping increase store sales and improve pet care.}
         } \\
     \end{tabularx}
 }
 
 % TODO projects
 
-\section{SKILLS}
+\section{\textbylang{COMPET\^ENCIAS}{SKILLS}}
 
 \begin{table}[htbp]
     \begin{tabularx}{\textwidth}{@{}lX@{}}
-        \textbf{Programming Languages} & C\# $\vert$ TypeScript $\vert$ JavaScript $\vert$ Python $\vert$ C++ $\vert$ C \\
-        \textbf{Frameworks \& Libraries} & .NET $\vert$ ASP.NET $\vert$ Angular $\vert$ Entity Framework $\vert$ SignalR $\vert$ React $\vert$ React Native $\vert$ Django $\vert$ Django REST Framework \\
-        \textbf{Databases} & SQL Server $\vert$ PostgreSQL $\vert$ Oracle \\
-        \textbf{Testing} & Playwright $\vert$ MSTest $\vert$ xUnit \\
-        \textbf{Tools} & Git $\vert$ Docker $\vert$ AWS $\vert$ Jira $\vert$ Figma \\
-        \textbf{Architecture \& Practices} & REST $\vert$ Swagger $\vert$ CI/CD $\vert$ Microservices $\vert$ Distributed Systems $\vert$ Clean Code \\
-        \textbf{Web Technologies} & HTML $\vert$ CSS $\vert$ SCSS \\
-        \textbf{Spoken Languages} & Portuguese (Native) $\vert$ English (Advanced) \\
+        \textbf{\textbylang{Linguagens de Programação}{Programming Languages}} & C\# $\vert$ TypeScript $\vert$ JavaScript $\vert$ Python $\vert$ C++ $\vert$ C \\
+        \textbf{\textbylang{Frameworks e Bibliotecas}{Frameworks \& Libraries}} & .NET $\vert$ ASP.NET $\vert$ Angular $\vert$ Entity Framework $\vert$ SignalR $\vert$ React $\vert$ React Native $\vert$ Django $\vert$ Django REST Framework \\
+        \textbf{\textbylang{Bancos de Dados}{Databases}} & SQL Server $\vert$ PostgreSQL $\vert$ Oracle \\
+        \textbf{\textbylang{Testes}{Testing}} & Playwright $\vert$ MSTest $\vert$ xUnit \\
+        \textbf{\textbylang{Ferramentas}{Tools}} & Git $\vert$ Docker $\vert$ AWS $\vert$ Jira $\vert$ Figma \\
+        \textbf{\textbylang{Arquitetura e Práticas}{Architecture \& Practices}} & REST $\vert$ Swagger $\vert$ CI/CD $\vert$ Microservices $\vert$ Distributed Systems $\vert$ Clean Code \\
+        \textbf{\textbylang{Tecnologias Web}{Web Technologies}} & HTML $\vert$ CSS $\vert$ SCSS \\
+        \textbf{\textbylang{Idiomas}{Spoken Languages}} & \textbylang{Português (Nativo) $\vert$ Inglês (Avançado)}{Portuguese (Native) $\vert$ English (Advanced)} \\
     \end{tabularx}
 \end{table}
 
-\section{CERTIFICATES}
+\section{\textbylang{CERTIFICADOS}{CERTIFICATES}}
 {
     \begin{tabularx}{\textwidth}{@{}lX@{}}
         2023 & From Zero to Hero: Unit testing for C\# Developers \\
